@@ -1,0 +1,4 @@
+- composer require devsrv/laravel-session-out
+- php artisan vendor:publish
+- php artisan vendor:publish --tag=public --force
+- put @include('sessionout::notify') on all the blade pages that requires authenticated user only
